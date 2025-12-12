@@ -169,7 +169,7 @@ class Build:
     def build(self, arch: str, mode: str, root: str = None, jobs: int = None):
         root = root or self.root
         cmd = [
-            'ninja', '-C', utils.target_output(root, arch, mode),
+            'ninja', '-v', '-C', utils.target_output(root, arch, mode),
             'flutter',
             # disable zip_archives
             # 'flutter/build/archives:artifacts',
